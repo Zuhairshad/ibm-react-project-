@@ -1,16 +1,44 @@
-# React + Vite
+# Paradise Nursery - Houseplant E-commerce Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Paradise Nursery is a premium React-based web application designed for houseplant enthusiasts. This project was developed as part of the IBM React Assignment, focusing on state management with Redux, dynamic routing, and premium UI/UX design.
 
-Currently, two official plugins are available:
+## 🌿 Key Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Redux State Management**: Handles a complex shopping cart system including item quantities and real-time total cost calculations.
+- **Dynamic Product Listing**: Displays 6 unique plants categorized into Air Purifying, Medicinal, and Decorative groups.
+- **Premium Design**: Implementation of modern glassmorphism, responsive layouts, and professional AI-generated photography.
+- **Interactive Shopping Cart**: Full CRUD functionality (Add, Increment, Decrement, Delete) with a seamless user experience.
+- **Multi-page Navigation**: Built with React Router for a smooth SPA (Single Page Application) feel.
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React**: Frontend framework (Vite-based)
+- **Redux Toolkit**: For global state management.
+- **React Router**: For client-side routing.
+- **Lucide React**: For modern and consistent iconography.
+- **Vanilla CSS**: Custom styling with modern CSS variables and glassmorphism.
 
-## Expanding the ESLint configuration
+## 🚀 Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/Zuhairshad/ibm-react-project-.git
+   ```
+2. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+3. **Run the development server**:
+   ```bash
+   npm run dev
+   ```
+
+## 📐 Project Structure
+
+- `src/components/`: Reusable UI components (Header, LandingPage, ProductList, CartPage).
+- `src/store/`: Redux store configuration and slices.
+- `src/data/`: Static plant data and image associations.
+- `src/assets/`: Premium plant photography and other media.
+
+---
+Developed by Zuhair Shad
